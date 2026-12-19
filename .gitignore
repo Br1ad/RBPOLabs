@@ -1,3 +1,9 @@
+# === Секреты и локальное окружение ===
+.env
+.env.*
+!.env.example
+*.local
+
 # === Временные файлы сборки Java и Maven ===
 target/
 *.ear
@@ -6,6 +12,7 @@ target/
 *.zip
 *.tar.gz
 *.rar
+hs_err_pid*.log
 
 # === Файлы настроек IntelliJ IDEA ===
 .idea/
@@ -15,16 +22,26 @@ target/
 out/
 gen/
 
-# === Скрипты Maven Wrapper (НЕ игнорируем! Они нужны для запуска) ===
-# Мы комментируем эти строки (удаляем символ #), только если хотим их скрыть.
-# Но хорошая практика — оставлять их в репозитории:
+# === VS Code / Eclipse (если вдруг откроешь там) ===
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+.project
+.classpath
+.factorypath
+
+# === Скрипты Maven Wrapper (НЕ игнорируем) ===
 # !.mvn/wrapper/maven-wrapper.jar
 # !mvnw
 # !mvnw.cmd
 
-# === Логи приложения ===
+# === Логи и временные файлы ===
 *.log
 logs/
+*.tmp
+*.bak
+*.swp
+*~
 
 # === Системные файлы ОС ===
 .DS_Store
