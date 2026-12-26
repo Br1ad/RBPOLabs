@@ -1,0 +1,1 @@
+-- Initial users and survey are seeded by DataInitializer with BCrypt password hashes.
